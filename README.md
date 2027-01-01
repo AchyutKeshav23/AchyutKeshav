@@ -28,9 +28,11 @@ Building full-stack web applications and AI-powered learning tools with **Angula
 
 ### Featured Project
 
-#### [EduQuest](https://github.com/AchyutKeshav23/eduquest)
-*Full-Stack · REST API · EmailJS*  
-An educational platform split across client ([`eduquest`](https://github.com/AchyutKeshav23/eduquest)).
+- **[EduQuest](https://github.com/AchyutKeshav23/eduquest)** — Full Angular web application.
+- **[EduTrack](https://github.com/SreejithKSGupta/edu-track)** *(with SreejithKSGupta)* — Frontend data handling module; paired with backend **[edu-server](https://github.com/harshjaiswal556/edu-server)** *(with harshjaiswal556)*.
+- **[CSAT Survey](https://github.com/AchyutKeshav23/CSAT-Survey)** — Java-based CRUD application for customer satisfaction surveys.
+- **[Employee Registration](https://github.com/AchyutKeshav23/Employee_Registration)** — Java JSP & Servlets app on Apache Tomcat with PostgreSQL for creating and editing employee records (includes project screenshots & setup notes).
+- **[LVC Project](https://github.com/AchyutKeshav23/lvc-project)** — Lightweight HTML, CSS, and JavaScript project *(see also [lvc-project1](https://github.com/AchyutKeshav23/lvc-project1))*.
 
 ---
 
